@@ -1,0 +1,7 @@
+# Independent showcase configuration
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.env
+.env.local
